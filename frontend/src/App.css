@@ -1,0 +1,22 @@
+:root { font-family: system-ui, sans-serif; color: #1f2937; background: #f3f4f6; }
+* { box-sizing: border-box; }
+.wrap { max-width: 780px; margin: 0 auto; padding: 12px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+h1 { margin: 0; font-size: 1.4rem; }
+h2 { font-size: 1.1rem; margin: 0 0 8px; }
+small { display: block; color: #6b7280; }
+.card { background: #fff; border-radius: 10px; padding: 16px; margin: 12px 0; box-shadow: 0 1px 3px #0002; }
+.auth { max-width: 380px; margin: 10vh auto; display: flex; flex-direction: column; gap: 10px; }
+.tabs { display: flex; gap: 6px; }
+.tabs button { flex: 1; }
+.tabs .on { background: #2563eb; color: #fff; }
+input { padding: 10px; border: 1px solid #d1d5db; border-radius: 6px; font-size: 1rem; max-width: 100%; }
+button { padding: 8px 12px; border: 1px solid #d1d5db; border-radius: 6px; background: #fff; cursor: pointer; }
+.primary { background: #2563eb; color: #fff; border: 0; padding: 10px; }
+.bar { height: 10px; background: #e5e7eb; border-radius: 5px; margin: 8px 0 12px; overflow: hidden; }
+.bar div { height: 100%; background: #2563eb; }
+.bar .hot { background: #dc2626; }
+.row { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; padding: 8px 0; border-top: 1px solid #eee; }
+.btns { display: flex; gap: 6px; flex-wrap: wrap; }
+.err { color: #dc2626; margin: 0; }
+.msg { background: #fef3c7; padding: 10px; border-radius: 8px; word-break: break-all; }
