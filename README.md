@@ -108,7 +108,7 @@ Create the tables by running [`backend/schema.sql`](backend/schema.sql) in the S
 - **Live demo:** https://campus-drive-gold.vercel.app
 - **Backend /health:** https://campusdrive-api-r5uk.onrender.com/health
 - **GitHub repository:** https://github.com/harshsirohi418/CampusDrive
-- **Demo video:** VIDEO_LINK
+- **Demo video:** https://drive.google.com/file/d/1MqCeGv-hh6VyHrUGj4RLgdR_PqrdfET9/view?usp=sharing
 - **Test login for evaluators:** `evaluator@example.com` / `Evaluate123`
 
 # 8. Declaration
